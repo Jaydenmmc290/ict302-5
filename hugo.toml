@@ -4,7 +4,7 @@
 # =====================================================================
 baseURL = 'https://example.org/'   # CONTENT: replace with the real hosting URL (e.g. GitHub Pages) before submitting
 locale = 'en-us'
-title = 'Group 5 Hugo'             # CONTENT: real site name (shows in the header and browser tab)
+title = 'Distracted Driving'             # CONTENT: real site name (shows in the header and browser tab)
 theme = 'hugo-PaperMod-master'
 enableRobotsTXT = true
 

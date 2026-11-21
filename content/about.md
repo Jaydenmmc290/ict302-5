@@ -19,12 +19,12 @@ Our solution to this problem is disabling the ability to access distracting info
 
 Hello! Come along and meet the team that responsible for this content.
 
-#### Jayden McBride - Technical Lead
+Jayden McBride - Technical Lead
 
-#### Zakia Sahla - Developer
+Zakia Sahla - Developer
 
-#### Connor Suddarth - Content Lead
+Connor Suddarth - Content Lead
 
-#### Colin Fedders- Design Lead
+Colin Fedders- Design Lead
 
 
