@@ -13,7 +13,7 @@ audiences = ['Teens', 'Parents']
 
 ## Passengers keep their phones
 
-Passengers in the car will not have to lock their phone. The phone lock system only activates when it detects that you are the one driving the car. Passengers can use their phone as usual, so nobody loses access out of convenience.
+Passengers in the car will not have to lock their phone. The phone lock system only activates when it detects that you are the one driving the car. Passengers can use their phone as usual, so nobody loses access for convenience.
 
 ## Riding in your own car
 
