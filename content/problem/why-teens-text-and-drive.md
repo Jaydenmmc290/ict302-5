@@ -17,7 +17,7 @@ Many teens use their phones while driving because they feel as though they have 
 
 ## Everyone else is doing it
 
-There's a strong pressure to stay connected, especially if the other teens are seen using their phones behind the wheel. If friend or classmates text, snap, or call while driving, it can seem normal and even expected which can create a cycle of risky habits.
+There's a strong pressure to stay connected, especially if the other teens are seen using their phones behind the wheel. If friends or classmates text, snap, or call while driving, it can seem normal and even expected which can create a cycle of risky habits.
 
 ## The tasks that pull attention away
 
