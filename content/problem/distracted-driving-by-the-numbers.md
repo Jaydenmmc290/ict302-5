@@ -22,7 +22,7 @@ Distracted driving-especially from smartphone use-is now one of the top emerging
 
 ## How many teens text and drive
 
-According to a recent CDC survey, about 42% of high school students admit to texting or emailing while driving at least once in the past month. This number highlights how common and risky this behavior remains.
+According to a recent CDC survey, about 39% of high school students admit to texting or emailing while driving at least once in the past month. This number highlights how common and risky this behavior remains.
 
 ## What counts as distracted driving
 
