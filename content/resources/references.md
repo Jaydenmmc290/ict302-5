@@ -2,7 +2,7 @@
 title = 'References'
 description = ''   # CONTENT: e.g. the research behind this site
 date = '2026-11-11'
-draft = true       # set to false once the page has real content
+draft = false       # set to false once the page has real content
 weight = 10
 categories = ['Resources']
 tags = ['sources', 'research']
