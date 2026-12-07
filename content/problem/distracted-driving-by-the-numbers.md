@@ -9,8 +9,8 @@ tags = ['statistics', 'texting', 'crashes']
 audiences = ['Everyone']
 
 [cover]
-  image = ''       # MEDIA: chart or infographic of the key statistics
-  alt = ''         # MEDIA: describe the image for screen readers
+  image = '/images/problem/by-the-numbers.png'
+  alt = 'Infographic: 3,208 deaths in 2024, 5 seconds to read a text, 1 in 4 parents saw distracted driving, 51% of parents worry'
   caption = ''
 +++
 
