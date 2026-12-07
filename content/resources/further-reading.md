@@ -30,7 +30,7 @@ A documentary made for the It Can Wait campaign, telling four true stories of li
 
 Families and drivers share the text messages that were being read or sent when their crashes happened.
 
-{{< youtube id=Oc3fN2MNlcg autoplay=false mute-true >}}
+{{< youtube id=Oc3fN2MNlcg autoplay=false mute=true >}}
 
 ## Organizations
 
