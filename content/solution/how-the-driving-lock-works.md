@@ -9,8 +9,8 @@ tags = ['driving lock', 'CarPlay', 'Android Auto', 'NHTSA']
 audiences = ['Everyone']
 
 [cover]
-  image = ''       # MEDIA: diagram of the lock turning on and off (connect -> drive -> park)
-  alt = ''         # MEDIA: describe the image for screen readers
+   image = '/images/solution/how-it-works.png'
+  alt = 'Three steps: phone connects to the car, the phone locks, the phone unlocks when parked'
   caption = ''
 +++
 
