@@ -9,9 +9,9 @@ tags = ['family controls', 'trip summaries', 'setup']
 audiences = ['Parents']
 
 [cover]
-  image = ''       # MEDIA: screenshot-style mockup of a trip summary
-  alt = ''         # MEDIA: describe the image for screen readers
-  caption = ''
+   image = '/images/families/family-controls.png'
+  alt = 'A phone showing a trip summary: lock stayed on, 18 minute drive, 0 overrides'
+ caption = ''
 +++
 
 <!-- WRITE HERE. Source material: Solutions para 4 (iOS/Android family controls; require the lock on a teen's phone; trip summary of lock status and overrides; Creaser 2015). -->
