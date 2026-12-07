@@ -1,0 +1,162 @@
+
+/* Driving Lock Simulator */
+
+.driving-lock-demo {
+    max-width: 650px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Parked and Driving buttons */
+  
+  .driving-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+  }
+  
+  .driving-controls button {
+    padding: 12px 28px;
+    border: 2px solid #ffc107;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--primary);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .driving-controls button.active {
+    background: #ffc107;
+    color: #111;
+  }
+  
+  /* Phone appearance */
+  
+  .demo-phone {
+    max-width: 340px;
+    margin: 25px auto;
+    padding: 30px 20px;
+    background: #17191e;
+    color: #ffffff;
+    border: 6px solid #383838;
+    border-radius: 35px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  }
+  
+  .lock-status {
+    padding: 15px 0;
+  }
+  
+  .lock-icon {
+    display: block;
+    font-size: 48px;
+    margin-bottom: 15px;
+  }
+  
+  .status-title {
+    color: #ffc107;
+    font-size: 21px;
+  }
+  
+  .status-description {
+    color: #cccccc;
+    font-size: 14px;
+  }
+  
+  /* Phone applications */
+  
+  .phone-apps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+  }
+  
+  .phone-app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    background: #30333b;
+    color: #ffffff;
+    padding: 18px 8px;
+    border: 1px solid #454545;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+  }
+  
+  .phone-app span {
+    font-size: 30px;
+  }
+  
+  .phone-app small {
+    color: #8de0a6;
+    font-size: 12px;
+  }
+  
+  .phone-app:hover {
+    border-color: #ffc107;
+    transform: translateY(-3px);
+  }
+  
+  /* Restricted applications */
+  
+  .phone-app.restricted {
+    background: #252525;
+    border-color: #ffc107;
+  }
+  
+  .phone-app.restricted span {
+    filter: grayscale(100%);
+    opacity: 0.5;
+  }
+  
+  .phone-app.restricted small {
+    color: #ffc107;
+  }
+  
+  /* Keyboard accessibility */
+  
+  .driving-lock-demo button:focus-visible {
+    outline: 3px solid #ffc107;
+    outline-offset: 4px;
+  }
+  
+  /* Feedback message */
+  
+  .demo-feedback {
+    min-height: 45px;
+    margin-top: 20px;
+    color: #ffc107;
+    font-size: 14px;
+  }
+  
+  /* Disclaimer */
+  
+  .demo-disclaimer {
+    margin-top: 25px;
+    color: var(--secondary);
+    font-size: 13px;
+  }
+  
+  /* Mobile responsiveness */
+  
+  @media (max-width: 480px) {
+    .driving-lock-demo {
+      padding: 5px;
+    }
+  
+    .demo-phone {
+      padding: 20px 12px;
+    }
+  
+    .driving-controls button {
+      padding: 10px 20px;
+    }
+  }
+  
