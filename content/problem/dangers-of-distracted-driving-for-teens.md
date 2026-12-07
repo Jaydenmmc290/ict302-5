@@ -7,6 +7,10 @@ weight = 40
 categories = ['Problem', 'Teen Safety']
 tags = ['teen drivers', 'distracted driving', 'texting and driving', 'road safety', 'driver safety']
 audiences = ['Teens', 'Parents', 'Everyone']
+[cover]
+  image = '/images/problem/dangers.png'
+  alt = 'A car crossing a football field: reading a text at 55 mph covers 100 yards without seeing the road'
+
 +++
 
 # The Dangers of Distracted Driving for Teenagers
