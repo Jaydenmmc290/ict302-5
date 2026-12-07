@@ -13,7 +13,7 @@ audiences = ['Parents']
 
 ## Worry behind the wheel
 
-More than half of parents-about 51%-worry that their teen will use a phone while driving (Jewett et al., Nationwide 2025). The dangers of distracted driving are a top concern, with parents fearing accidents, missed messages, and the temptation of constant connectivity.
+More than half of parents (about 51%) worry that their teen will use a phone while driving (Jewett et al., Nationwide 2025). The dangers of distracted driving are a top concern, with parents fearing accidents, missed messages, and the temptation of constant connectivity.
 
 ## Riding with other teen drivers
 
