@@ -9,9 +9,9 @@ tags = ['teens', 'independence', 'privacy']
 audiences = ['Teens']
 
 [cover]
-  image = ''       # MEDIA: photo of a teen driver (phone put away)
-  alt = ''         # MEDIA: describe the image for screen readers
-  caption = ''
+  image = '/images/families/teen-driver.png'
+  alt = 'A steering wheel next to a locked phone showing Driving mode with an emergency call button'
+   caption = ''
 +++
 
 <!-- WRITE HERE. Source material: Target Analysis para 1-2 (ages 14-19; driving to school/work; need simple info, emergency access, independence, privacy, trust; what information is shared). -->
