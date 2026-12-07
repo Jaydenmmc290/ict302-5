@@ -2,7 +2,7 @@
 title = 'About This Site'
 description = ''   # CONTENT: one-sentence summary
 date = '2026-11-11'
-draft = true
+draft = false
 ShowToc = false
 ShowReadingTime = false
 +++
