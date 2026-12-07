@@ -18,7 +18,7 @@ audiences = ['Everyone']
 
 ## Turning on automatically
 
-The driving lock system activates automatically whenever your phones connects to your car through CarPlay, Android Auto, or Bluetooth. You don't have to do anything, just start the car and the phone lock takes care of the rest, following NHTSA 2016 guidelines on when driving begins.
+The driving lock system activates automatically whenever your phone connects to your car through CarPlay, Android Auto, or Bluetooth. You don't have to do anything, just start the car and the phone lock takes care of the rest, following NHTSA 2016 guidelines on when driving begins.
 
 ## While the car is running
 
@@ -26,4 +26,4 @@ Once the system detects you're driving, it restricts access to distracting apps 
 
 ## When the phone unlocks
 
-As soon as you park or turn off the car, your phone lock automatically switches off. You regain full access to your device and can safely catch up on massages or notifications without risking your safety or anyone else's. 
+As soon as you park or turn off the car, your phone lock automatically switches off. You regain full access to your device and can safely catch up on messages or notifications without risking your safety or anyone else's. 
