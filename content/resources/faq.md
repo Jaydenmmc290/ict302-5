@@ -15,7 +15,7 @@ audiences = ['Everyone']
 
 Q: Will the lock block phones for passengers too?
 
-No the lock only activates on the phone that's connected as the driver. Passengers can use their phones as usual.
+No, the lock only activates on the phone that's connected as the driver. Passengers can use their phones as usual.
 
 Q: Can I still use my phone in an emergency?
 
@@ -37,7 +37,7 @@ You can unlock your phone by entering a passenger override code. Every override 
 
 Q: What does the lock share about me?
 
-The lock only tracks your phone's movement to know you're driving. It never shares tour messages, contacts, or location details.
+The lock only tracks your phone's movement to know you're driving. It never shares your messages, contacts, or location details.
 
 ## For parents
 
