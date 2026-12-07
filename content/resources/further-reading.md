@@ -24,7 +24,7 @@ Want to learn more? These articles, videos and organizations cover distracted dr
 
 A documentary made for the It Can Wait campaign, telling four true stories of lives changed by texting while driving.
 
-{{< youtube _Xk1vCqfYpos>}}
+{{< youtube id=Xk1vCqfYpos autoplay=true mute=true >}}
 
 ### The Last Text (AT&T It Can Wait)
 
