@@ -2,7 +2,7 @@
 title = 'Passengers and Overrides'
 description = ''   # CONTENT: one-sentence summary shown in lists and search
 date = '2026-11-11'
-draft = true       # set to false once the page has real content
+draft = false       # set to false once the page has real content
 weight = 30
 categories = ['The Solution']
 tags = ['passengers', 'overrides', 'NHTSA']
