@@ -9,8 +9,8 @@ tags = ['smartphones', 'social media', 'statistics']
 audiences = ['Teens', 'Parents']
 
 [cover]
-  image = ''       # MEDIA: photo of a teen on a phone (not driving)
-  alt = ''         # MEDIA: describe the image for screen readers
+  image = '/images/problem/teen-phone.png'       # MEDIA: photo of a teen on a phone (not driving)
+  alt = 'A phone screen full of group chat, Snapchat and social media notifications'
   caption = ''
 +++
 
