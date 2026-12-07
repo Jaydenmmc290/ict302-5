@@ -4,7 +4,7 @@ description = 'Learn why distracted driving is especially dangerous for teenage 
 date = '2026-11-15'
 draft = false
 weight = 40
-categories = ['Problem', 'Teen Safety']
+categories = ['The Problem']
 tags = ['teen drivers', 'distracted driving', 'texting and driving', 'road safety', 'driver safety']
 audiences = ['Teens', 'Parents', 'Everyone']
 [cover]
